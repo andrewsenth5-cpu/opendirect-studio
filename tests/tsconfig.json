@@ -2,6 +2,7 @@
   "extends": "../tsconfig.base.json",
   "compilerOptions": {
     "lib": ["ES2024", "DOM"],
+    "allowJs": true,
     "types": ["node"]
   },
   "include": [".", "../*.config.ts"]
