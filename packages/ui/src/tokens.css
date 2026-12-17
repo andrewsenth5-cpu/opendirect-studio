@@ -1,0 +1,22 @@
+/* The only place with colour values. The table is in SPEC.md, section 12.8. */
+@theme static {
+  --color-*: initial;
+  --color-bg: #071a1a;
+  --color-surface-1: #0b2423;
+  --color-surface-2: #103130;
+  --color-border: #1c4442;
+  --color-text: #e8f5f4;
+  --color-text-muted: #8fb3b1;
+  --color-accent: #0abab5;
+  --color-accent-hover: #5fd6d1;
+  --color-accent-pressed: #089a96;
+  --color-on-accent: #04201f;
+  --color-danger: #ff7a7a;
+  --color-warning: #ffc857;
+
+  --spacing: 4px;
+  --radius-*: initial;
+  --radius: 10px;
+
+  --font-sans: system-ui, 'Segoe UI', sans-serif;
+}

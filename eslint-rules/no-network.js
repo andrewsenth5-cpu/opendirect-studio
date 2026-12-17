@@ -42,6 +42,7 @@ export default {
         if (node.object.name === 'electron' && name === 'net') report(node, 'electron.net');
       },
       ImportDeclaration(node) {
+        if (node.importKind === 'type') return;
         checkSource(node, node.source);
         if (node.source.value !== 'electron') return;
         for (const item of node.specifiers) {
